@@ -1,0 +1,162 @@
+[
+  {
+    "id": "break-down",
+    "word": "break down",
+    "zh": "拆解；分解（问题/任务）",
+    "category": "thinking",
+    "example": "Let's break this big problem down into smaller steps.",
+    "tip": "学编程和跟 AI 提需求时最高频的短语。"
+  },
+  {
+    "id": "stick-with",
+    "word": "stick with",
+    "zh": "坚持做下去",
+    "category": "daily",
+    "example": "A 5-minute habit is much easier to stick with.",
+    "tip": "比 keep doing 更地道。"
+  },
+  {
+    "id": "run-into",
+    "word": "run into",
+    "zh": "遇到（问题/报错/困难）",
+    "category": "coding",
+    "example": "I ran into a weird error when running the script.",
+    "tip": "过去式是 ran into。"
+  },
+  {
+    "id": "figure-out",
+    "word": "figure out",
+    "zh": "弄明白；想出办法",
+    "category": "daily",
+    "example": "I'll figure out how this loop works today.",
+    "tip": "日常和职场万能动词短语。"
+  },
+  {
+    "id": "double-check",
+    "word": "double-check",
+    "zh": "再次确认；复查",
+    "category": "work",
+    "example": "Let me double-check the output before pushing it.",
+    "tip": "比 check again 更自然。"
+  },
+  {
+    "id": "feedback-loop",
+    "word": "feedback loop",
+    "zh": "反馈闭环",
+    "category": "meta",
+    "example": "AI creates a super fast feedback loop for learning.",
+    "tip": "颠覆性学习的核心概念词。"
+  },
+  {
+    "id": "keep-it-short",
+    "word": "keep it short",
+    "zh": "简短地说",
+    "category": "daily",
+    "example": "I'm on my phone, so I'll keep it short.",
+    "tip": "手机聊天神句。"
+  },
+  {
+    "id": "edge-case",
+    "word": "edge case",
+    "zh": "边界情况；极端特例",
+    "category": "coding",
+    "example": "Don't forget to handle the empty-input edge case.",
+    "tip": "写代码和做测试时常用。"
+  },
+  {
+    "id": "refactor",
+    "word": "refactor",
+    "zh": "重构（优化代码结构但不改功能）",
+    "category": "coding",
+    "example": "Now that it works, let's refactor this function.",
+    "tip": "对应英文：make it work, then make it clean。"
+  },
+  {
+    "id": "iterate",
+    "word": "iterate",
+    "zh": "迭代；持续改进",
+    "category": "meta",
+    "example": "Build a tiny version first, then iterate quickly.",
+    "tip": "强调小步快跑，不求一次完美。"
+  },
+  {
+    "id": "blocker",
+    "word": "blocker",
+    "zh": "卡点；阻碍进度的事",
+    "category": "work",
+    "example": "My main blocker right now is reading JSON files.",
+    "tip": "站会/复盘高频词。"
+  },
+  {
+    "id": "pay-off",
+    "word": "pay off",
+    "zh": "获得回报；见效",
+    "category": "daily",
+    "example": "Consistent small practice really pays off.",
+    "tip": "鼓励坚持时的地道表达。"
+  },
+  {
+    "id": "put-simply",
+    "word": "put that simply",
+    "zh": "简单来说；换简单的话讲",
+    "category": "daily",
+    "example": "Could you put that more simply?",
+    "tip": "让 AI 降维解释时的必用句。"
+  },
+  {
+    "id": "track-down",
+    "word": "track down",
+    "zh": "追踪定位（Bug/原因）",
+    "category": "coding",
+    "example": "It took ten minutes to track down the bug.",
+    "tip": "排查问题很有画面感。"
+  },
+  {
+    "id": "trade-off",
+    "word": "trade-off",
+    "zh": "权衡；取舍",
+    "category": "thinking",
+    "example": "There is always a trade-off between speed and depth.",
+    "tip": "做技术或生活决策高频词。"
+  },
+  {
+    "id": "walk-through",
+    "word": "walk me through",
+    "zh": "带我一步步走一遍/讲明白",
+    "category": "work",
+    "example": "Could you walk me through this function line by line?",
+    "tip": "学代码时让 AI 逐行讲解非常好用。"
+  },
+  {
+    "id": "in-other-words",
+    "word": "in other words",
+    "zh": "换句话说",
+    "category": "thinking",
+    "example": "In other words, output matters more than passive reading.",
+    "tip": "费曼学习法复述神器。"
+  },
+  {
+    "id": "push-to-repo",
+    "word": "push to the repo",
+    "zh": "推送到代码仓库",
+    "category": "coding",
+    "example": "I updated my notes and pushed them to the repo.",
+    "tip": "repo 是 repository 的常见简称。"
+  },
+  {
+    "id": "familiar-with",
+    "word": "familiar with",
+    "zh": "熟悉……",
+    "category": "daily",
+    "example": "I'm not familiar with dictionaries in Python yet.",
+    "tip": "比 I don't know 更委婉自然。"
+  },
+  {
+    "id": "get-the-hang-of",
+    "word": "get the hang of",
+    "zh": "摸到门道；逐渐上手",
+    "category": "daily",
+    "example": "I'm starting to get the hang of GitHub.",
+    "tip": "非常地道的母语者表达！"
+  }
+]
