@@ -7,10 +7,11 @@
 
 ## 🧭 30 秒快速开始（手机端友好）
 
-1. **先看总纲**：打开 [`PLAN.md`](./PLAN.md)，了解这套方案为什么能颠覆传统学习。
-2. **复制一条 Prompt 直接开练**：打开 [`prompts/PROMPT_LIBRARY.md`](./prompts/PROMPT_LIBRARY.md)，复制任意角色指令发给 AI。
-3. **打开今日第 1 天日志**：查看 [`logs/2026-12-21_day01.md`](./logs/2026-12-21_day01.md)，按清单完成 **15 分钟启动任务**。
-4. **有电脑时运行练习工具**：
+1. **第一次用先看操作手册**：打开 [`HOW_TO_USE.md`](./HOW_TO_USE.md)，里面有手把手「手机端 / 电脑端」怎么用、说什么、敲什么命令。
+2. **了解整体方案**：打开 [`PLAN.md`](./PLAN.md)，了解这套方案为什么能颠覆传统学习。
+3. **复制一条 Prompt 直接开练**：打开 [`prompts/PROMPT_LIBRARY.md`](./prompts/PROMPT_LIBRARY.md)，复制任意角色指令发给 AI。
+4. **打开今日第 1 天日志**：查看 [`logs/2026-12-21_day01.md`](./logs/2026-12-21_day01.md)，按清单完成 **15 分钟启动任务**。
+5. **有电脑时运行练习工具**：
    ```bash
    python3 tools/study_cli.py today
    python3 tools/study_cli.py quiz
@@ -23,6 +24,7 @@
 
 | 模块 | 文件 | 内容说明 |
 | :--- | :--- | :--- |
+| **使用说明书** | [`HOW_TO_USE.md`](./HOW_TO_USE.md) | **新手必看**：手机端/电脑端具体操作步骤、真实示范对话、一周课表与 Q&A |
 | **总纲方案** | [`PLAN.md`](./PLAN.md) | 颠覆性学习的 5 大范式转移、双轨融合战略、12 周总路线图与验收标准 |
 | **AI 提示词库** | [`prompts/PROMPT_LIBRARY.md`](./prompts/PROMPT_LIBRARY.md) | 12 套即复制即用的高阶 Prompt（英语私教、费曼学生、代码审查、错题分析等） |
 | **英语实战** | [`english/GOALS_AND_PLAN.md`](./english/GOALS_AND_PLAN.md) | 12 周英语目标、每周主题与每日训练结构 |
