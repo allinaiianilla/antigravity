@@ -3,3 +3,4 @@ __pycache__/
 .DS_Store
 .env
 english/progress_local.json
+programming/labs/expenses_local.csv

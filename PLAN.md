@@ -1,9 +1,11 @@
 # 借助 AI 颠覆性学习方案（AI-Native Learning OS）
 
-> **版本**：v1.0  
+> **版本**：v2.0（已升级至 **6–12 个月 / 52 周目标导向完整版**）  
 > **创建日期**：2026-12-21  
 > **适用设备**：手机碎片学习 + 电脑/云端实践  
 > **核心主线**：英语（English）× 编程（Python + AI 协同）× 元学习（Meta-Learning）
+
+> 🚀 **想看完整的半年 / 一年 52 周课表？** 请直接打开 [`YEAR_PLAN.md`](./YEAR_PLAN.md)、[`programming/YEAR_CURRICULUM.md`](./programming/YEAR_CURRICULUM.md) 和 [`english/YEAR_CURRICULUM.md`](./english/YEAR_CURRICULUM.md)——每一节课都绑定了「**解决什么真实问题 + 获得什么实际能力**」。
 
 ---
 

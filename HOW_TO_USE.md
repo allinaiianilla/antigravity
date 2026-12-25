@@ -111,31 +111,39 @@ python3 --version
 
 ---
 
-### 日常直接可用的 4 条工具命令
+### 日常直接可用的 6 条工具命令（v2.0）
 
 在 `antigravity` 文件夹里运行：
 
 | 你想干嘛 | 复制运行这条命令 | 运行后会发生什么 |
 | :--- | :--- | :--- |
 | **看今天要做什么** | `python3 tools/study_cli.py today` | 打印今日 5 分钟/15 分钟任务 + 随机抽 1 个推荐词和例句 |
-| **抽背 5 个英文词** | `python3 tools/study_cli.py quiz --count 5` | 终端出题：先想中文 → 按回车揭晓答案和例句 → 输入 `y`/`n` 自评（没记住的下次优先考！） |
-| **只练编程相关词** | `python3 tools/study_cli.py quiz --count 5 --category coding` | 只抽 `coding` 分类的词（可选：`daily` / `work` / `thinking` / `meta`） |
+| **查任意一周的双轨课表** | `python3 tools/study_cli.py roadmap --week 1` | 同时显示第 N 周的「编程解决问题目标」+「英语真实沟通任务」 |
+| **按阶段/分类背单词** | `python3 tools/study_cli.py quiz --count 5 --quarter Q1` | 终端出题：自评 `y`/`n`（没记住的下次优先考；支持 `--quarter Q1~Q4` 和 `--category`） |
+| **安全添加新词条** | `python3 tools/study_cli.py add-word` | 交互式把新词写进 `english/VOCAB_BANK.json`，不怕 JSON 写错 |
 | **生成今天的日志** | `python3 tools/study_cli.py new-log` | 自动在 `logs/` 下新建 `YYYY-MM-DD_dayXX.md`，填好模板 |
-| **看累积进度** | `python3 tools/study_cli.py stats` | 显示词库总量、已复习词数、初步掌握数、日志篇数、实验脚本数 |
+| **看累积进度与连续天数** | `python3 tools/study_cli.py stats` | 显示 80 词库分布、已掌握数、连续打卡天数、建议当前周次 |
 
 ---
 
-### 运行 3 个 Python 练习脚本（从简单到进阶）
+### 运行 8 个「解决真实问题」的 Python 实战脚本
 
 ```bash
-# 第 1 个：基础输入输出与双语问候（最快体验）
+# Q1 入门三件套（先体验成就感）
 python3 programming/labs/01_greeting.py
-
-# 第 2 个：猜数字小游戏（选 1/2/3 难度，输入 q 退出）
 python3 programming/labs/03_guess_number.py
+python3 programming/labs/02_vocab_quiz.py --quarter Q1
 
-# 第 3 个：单词主动回忆测验（等价于 study_cli.py quiz）
-python3 programming/labs/02_vocab_quiz.py
+# Q1~Q2 实用工具五件套（直接解决生活/工作问题）
+python3 programming/labs/04_expense_tracker.py add 35 food "午餐牛肉面"
+python3 programming/labs/04_expense_tracker.py summary --budget 3000
+python3 programming/labs/05_file_organizer.py ./some_folder          # 先预览不真移动！
+python3 programming/labs/06_habit_srs_engine.py --demo               # 模拟遗忘曲线排期
+python3 programming/labs/07_text_note_search.py "反馈闭环"           # 全文搜本地笔记
+python3 programming/labs/08_log_analyzer.py --demo                   # 报错日志 Top 诊断
+
+# 一键跑通全部自动化单元测试
+python3 -m unittest discover -s programming/tests -v
 ```
 
 ### 你怎么自己动手改代码？（以挑战 1 为例）

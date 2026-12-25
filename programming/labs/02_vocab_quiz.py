@@ -20,11 +20,14 @@ VOCAB_FILE = REPO_ROOT / "english" / "VOCAB_BANK.json"
 PROGRESS_FILE = REPO_ROOT / "english" / "progress_local.json"
 
 
-def load_vocab(category: str | None = None) -> list[dict]:
-    """Load vocabulary entries, optionally filtered by category."""
+def load_vocab(category: str | None = None, quarter: str | None = None) -> list[dict]:
+    """Load vocabulary entries, optionally filtered by category and quarter."""
     items = json.loads(VOCAB_FILE.read_text(encoding="utf-8"))
     if category and category != "all":
         items = [item for item in items if item.get("category") == category]
+    if quarter and quarter.lower() != "all":
+        target_q = quarter.upper()
+        items = [item for item in items if item.get("quarter", "").upper() == target_q]
     return items
 
 
@@ -65,11 +68,13 @@ def normalize(text: str) -> str:
     return " ".join(text.strip().lower().split())
 
 
-def run_quiz(count: int = 5, category: str = "all") -> None:
+def run_quiz(count: int = 5, category: str = "all", quarter: str = "all") -> None:
     """Run an interactive flashcard/recall quiz in the terminal."""
-    items = load_vocab(category)
+    items = load_vocab(category=category, quarter=quarter)
     if not items:
-        print(f"没有找到分类 '{category}' 的词条，请检查 english/VOCAB_BANK.json。")
+        print(
+            f"没有找到分类 '{category}' / 季度 '{quarter}' 的词条，请检查 english/VOCAB_BANK.json。"
+        )
         return
 
     progress = load_progress()
@@ -77,11 +82,14 @@ def run_quiz(count: int = 5, category: str = "all") -> None:
     missed: list[dict] = []
     correct_count = 0
 
-    print(f"\n=== 英语高频词主动回忆测验（共 {len(selected)} 题，分类：{category}）===")
+    print(
+        f"\n=== 英语高频词主动回忆测验（共 {len(selected)} 题，分类：{category}，阶段：{quarter}）==="
+    )
     print("规则：看到英文先在脑中想中文意思，按回车看答案并自评是否答对。\n")
 
     for idx, item in enumerate(selected, start=1):
-        print(f"[{idx}/{len(selected)}] {item['word']}  ({item['category']})")
+        q_tag = item.get("quarter", "Q1")
+        print(f"[{idx}/{len(selected)}] {item['word']}  ({q_tag} · {item['category']})")
         input("先想一想意思（或输入你的答案），按回车揭晓答案: ")
         print(f"  中文：{item['zh']}")
         print(f"  例句：{item['example']}")
@@ -118,14 +126,19 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--category",
         default="all",
-        help="Filter category: all, daily, coding, work, thinking, meta",
+        help="Filter category: all, daily, coding, work, thinking, meta, communication, api_data, product",
+    )
+    parser.add_argument(
+        "--quarter",
+        default="all",
+        help="Filter quarter: all, Q1, Q2, Q3, Q4",
     )
     return parser.parse_args()
 
 
 def main() -> None:
     args = parse_args()
-    run_quiz(count=max(1, args.count), category=args.category)
+    run_quiz(count=max(1, args.count), category=args.category, quarter=args.quarter)
 
 
 if __name__ == "__main__":
